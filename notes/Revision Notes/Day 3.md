@@ -798,7 +798,681 @@ He is the only one of the students who **works** hard.
 
 
 
-# **MATHEMATICS: SIMPLE INTEREST (SI) & COMPOUND INTEREST (CI)**
+# 3. MATHEMATICS: SIMPLE INTEREST (SI) & COMPOUND INTEREST (CI)
+
+## A. BASIC TERMS
+
+| Term | Meaning |
+|---|---|
+| **Principal (P)** | Original amount borrowed or invested |
+| **Rate (R)** | Annual rate of interest (%) |
+| **Time (T)** | Period for which money is borrowed or invested |
+| **Interest (I)** | Extra money paid or earned |
+| **Amount (A)** | Principal + Interest |
+
+### Important Points
+
+- Rate is generally given per annum (p.a.).
+- Time should be expressed in years unless otherwise stated.
+- Amount = Principal + Interest.
+
+---
+
+## B. SIMPLE INTEREST (SI)
+
+### 1. Meaning
+
+- Interest is calculated only on the original principal.
+- Interest remains constant every year.
+- No interest is earned on previously accumulated interest.
+
+### 2. Important Formulas
+
+**Simple Interest:**
+
+$$
+SI = \frac{P \times R \times T}{100}
+$$
+
+**Amount:**
+
+$$
+A = P + SI
+$$
+
+**Principal:**
+
+$$
+P = \frac{SI \times 100}{R \times T}
+$$
+
+**Rate:**
+
+$$
+R = \frac{SI \times 100}{P \times T}
+$$
+
+**Time:**
+
+$$
+T = \frac{SI \times 100}{P \times R}
+$$
+
+Where:
+
+- P = Principal
+- R = Rate (% p.a.)
+- T = Time (years)
+- SI = Simple Interest
+- A = Amount
+
+### 3. Solved Examples
+
+**Example 1: Find SI and Amount**
+
+Question: Find the SI on ₹5,000 at 10% p.a. for 2 years.
+
+Given:
+- P = ₹5,000
+- R = 10%
+- T = 2 years
+
+$$
+SI = \frac{5000 \times 10 \times 2}{100}
+$$
+
+$$
+SI = ₹1,000
+$$
+
+$$
+A = P + SI
+$$
+
+$$
+A = 5000 + 1000
+$$
+
+$$
+A = ₹6,000
+$$
+
+**Example 2: Find Rate**
+
+Question: ₹4,000 earns ₹800 as SI in 2 years. Find the rate.
+
+$$
+R = \frac{800 \times 100}{4000 \times 2}
+$$
+
+$$
+R = 10\%
+$$
+
+**Example 3: Find Time**
+
+Question: In how many years will ₹2,000 earn ₹600 at 5% SI?
+
+$$
+T = \frac{600 \times 100}{2000 \times 5}
+$$
+
+$$
+T = 6 \text{ years}
+$$
+
+**Example 4: Find Principal**
+
+Question: Find the principal if SI = ₹500 at 10% for 2 years.
+
+$$
+P = \frac{500 \times 100}{10 \times 2}
+$$
+
+$$
+P = ₹2,500
+$$
+
+### 4. Important SI Shortcuts
+
+**Shortcut 1: Interest for One Year**
+
+$$
+SI_{1yr} = \frac{P \times R}{100}
+$$
+
+Example: Interest on ₹10,000 at 5% for one year.
+
+$$
+SI = \frac{10000 \times 5}{100} = ₹500
+$$
+
+**Shortcut 2: Interest for Multiple Years**
+
+Under SI, annual interest remains constant.
+
+Example: ₹10,000 at 5% for 3 years.
+
+| Year | Interest |
+|---|---:|
+| 1st Year | ₹500 |
+| 2nd Year | ₹500 |
+| 3rd Year | ₹500 |
+| **Total SI** | **₹1,500** |
+
+**Shortcut 3: Time Required to Double Money (SI)**
+
+When the amount becomes twice the principal:
+
+$$
+A = 2P
+$$
+
+Therefore:
+
+$$
+SI = 2P - P = P
+$$
+
+Hence:
+
+$$
+T = \frac{100}{R}
+$$
+
+Example: At 10% SI:
+
+$$
+T = \frac{100}{10} = 10 \text{ years}
+$$
+
+---
+
+## C. COMPOUND INTEREST (CI)
+
+### 1. Meaning
+
+- Interest is calculated on Principal + Previous Interest.
+- Interest earns further interest.
+- Interest generally increases every year when the rate is positive.
+
+**Illustration: ₹1,000 at 10% CI**
+
+| Year | Opening Amount | Interest | Closing Amount |
+|---|---:|---:|---:|
+| 1 | ₹1,000 | ₹100 | ₹1,100 |
+| 2 | ₹1,100 | ₹110 | ₹1,210 |
+
+Observe:
+
+- First-year interest = ₹100.
+- Second-year interest = ₹110.
+- Interest is calculated on the accumulated amount.
+
+### 2. Important Formulas
+
+**Amount (Annual Compounding):**
+
+$$
+A = P\left(1+\frac{R}{100}\right)^T
+$$
+
+**Compound Interest:**
+
+$$
+CI = A - P
+$$
+
+**Direct Formula:**
+
+$$
+CI = P\left(1+\frac{R}{100}\right)^T - P
+$$
+
+### 3. Solved Examples
+
+**Example 1: Find CI for 2 Years**
+
+Question: Find CI on ₹10,000 at 10% p.a. for 2 years.
+
+$$
+A = 10000(1.1)^2
+$$
+
+$$
+A = 10000 \times 1.21
+$$
+
+$$
+A = ₹12,100
+$$
+
+$$
+CI = 12100 - 10000
+$$
+
+$$
+CI = ₹2,100
+$$
+
+**Example 2: Find CI for 3 Years**
+
+Question: Find CI on ₹5,000 at 10% p.a. for 3 years.
+
+$$
+A = 5000(1.1)^3
+$$
+
+$$
+A = 5000 \times 1.331
+$$
+
+$$
+A = ₹6,655
+$$
+
+$$
+CI = 6655 - 5000
+$$
+
+$$
+CI = ₹1,655
+$$
+
+### 4. Difference Between SI and CI
+
+| Simple Interest | Compound Interest |
+|---|---|
+| Calculated on original principal | Calculated on accumulated amount |
+| Interest remains constant | Interest generally increases |
+| Linear growth | Compound growth |
+| $SI = \frac{PRT}{100}$ | $A = P(1+\frac{R}{100})^T$ |
+
+**Important Exam Fact:**
+
+For the same principal and rate, CI is greater than SI whenever the time is more than one year (assuming a positive rate and annual compounding).
+
+### 5. Shortcut: Difference Between CI and SI
+
+**For 2 Years (Annual Compounding)**
+
+$$
+CI - SI = P\left(\frac{R}{100}\right)^2
+$$
+
+Example: P = ₹10,000 and R = 10%.
+
+$$
+CI - SI = 10000\left(\frac{10}{100}\right)^2
+$$
+
+$$
+= 10000 \times 0.01
+$$
+
+$$
+= ₹100
+$$
+
+**For 3 Years (Annual Compounding)**
+
+$$
+CI - SI = P\left(\frac{R}{100}\right)^2
+\left(3+\frac{R}{100}\right)
+$$
+
+Note: This shortcut is specifically for three years of annual compounding.
+
+---
+
+## D. DIFFERENT TYPES OF COMPOUNDING
+
+### 1. Half-Yearly Compounding
+
+**Rules:**
+
+- Divide the annual rate by 2.
+- Multiply the time by 2.
+
+**Formula:**
+
+$$
+A = P\left(1+\frac{R}{200}\right)^{2T}
+$$
+
+Example: Find CI on ₹10,000 at 10% p.a. for 1 year.
+
+$$
+A = 10000(1.05)^2
+$$
+
+$$
+A = 10000 \times 1.1025
+$$
+
+$$
+A = ₹11,025
+$$
+
+$$
+CI = 11025 - 10000
+$$
+
+$$
+CI = ₹1,025
+$$
+
+### 2. Quarterly Compounding
+
+**Rules:**
+
+- Divide the annual rate by 4.
+- Multiply the time by 4.
+
+**Formula:**
+
+$$
+A = P\left(1+\frac{R}{400}\right)^{4T}
+$$
+
+Example: Find CI on ₹10,000 at 8% p.a. for 1 year.
+
+$$
+A = 10000(1.02)^4
+$$
+
+$$
+A = ₹10,824.32
+$$
+
+$$
+CI = 10824.32 - 10000
+$$
+
+$$
+CI = ₹824.32
+$$
+
+### 3. Compounding Frequency: Quick Revision
+
+| Compounding | Rate per Period | Number of Periods |
+|---|---|---|
+| Annually | R | T |
+| Half-Yearly | R/2 | 2T |
+| Quarterly | R/4 | 4T |
+| Monthly | R/12 | 12T |
+
+**General Formula:**
+
+$$
+A = P\left(1+\frac{R}{100n}\right)^{nT}
+$$
+
+Where:
+
+- P = Principal
+- R = Annual rate (%)
+- T = Time in years
+- n = Number of compounding periods per year.
+
+---
+
+## E. DEPRECIATION
+
+### 1. Meaning
+
+Depreciation means a reduction in the value of an asset over time.
+
+**Examples:**
+
+- Vehicles
+- Machinery
+- Equipment
+
+### 2. Formula
+
+$$
+V = P\left(1-\frac{R}{100}\right)^T
+$$
+
+Where:
+
+- V = Final value
+- P = Original value
+- R = Annual depreciation rate
+- T = Time in years
+
+### 3. Solved Example
+
+Question: A machine worth ₹20,000 depreciates at 10% annually. Find its value after 2 years.
+
+$$
+V = 20000(1-0.10)^2
+$$
+
+$$
+V = 20000(0.9)^2
+$$
+
+$$
+V = 20000 \times 0.81
+$$
+
+$$
+V = ₹16,200
+$$
+
+### 4. Appreciation vs Depreciation
+
+**Appreciation:** Increase in value. Use the plus sign.
+
+$$
+V = P\left(1+\frac{R}{100}\right)^T
+$$
+
+**Depreciation:** Decrease in value. Use the minus sign.
+
+$$
+V = P\left(1-\frac{R}{100}\right)^T
+$$
+
+---
+
+## F. IMPORTANT SI & CI EXAM TRAPS
+
+### 1. Convert Months into Years
+
+| Months | Years |
+|---|---|
+| 3 Months | 1/4 Year |
+| 6 Months | 1/2 Year |
+| 9 Months | 3/4 Year |
+
+### 2. Simple Interest
+
+- Interest remains constant every year.
+- Always calculated on the original principal.
+
+### 3. Compound Interest
+
+- Interest is calculated on the accumulated amount.
+- Previous interest also earns interest.
+
+### 4. CI Is Not the Same as Amount
+
+$$
+Amount = Principal + CI
+$$
+
+$$
+CI = Amount - Principal
+$$
+
+### 5. Half-Yearly Compounding
+
+- Rate ÷ 2
+- Time × 2
+
+### 6. Quarterly Compounding
+
+- Rate ÷ 4
+- Time × 4
+
+### 7. Depreciation
+
+Use the minus sign in the formula.
+
+### 8. Doubling Time Under SI
+
+$$
+T = \frac{100}{R}
+$$
+
+### 9. Difference Between CI and SI (2 Years)
+
+$$
+CI - SI = P\left(\frac{R}{100}\right)^2
+$$
+
+### 10. Read the Question Carefully
+
+Identify what the question asks for:
+
+- Interest
+- Amount
+- Principal
+- Rate
+- Time
+
+Do not confuse CI with the total amount.
+
+---
+
+## G. COMPLETE FORMULA REVISION SHEET
+
+### 1. Simple Interest
+
+$$
+SI = \frac{PRT}{100}
+$$
+
+$$
+A = P + SI
+$$
+
+$$
+P = \frac{SI \times 100}{RT}
+$$
+
+$$
+R = \frac{SI \times 100}{PT}
+$$
+
+$$
+T = \frac{SI \times 100}{PR}
+$$
+
+$$
+T_{\text{double}} = \frac{100}{R}
+$$
+
+### 2. Compound Interest
+
+$$
+A = P\left(1+\frac{R}{100}\right)^T
+$$
+
+$$
+CI = A - P
+$$
+
+**Difference for 2 Years:**
+
+$$
+CI - SI = P\left(\frac{R}{100}\right)^2
+$$
+
+**Difference for 3 Years:**
+
+$$
+CI - SI = P\left(\frac{R}{100}\right)^2
+\left(3+\frac{R}{100}\right)
+$$
+
+### 3. Special Cases
+
+**Half-Yearly:**
+
+$$
+A = P\left(1+\frac{R}{200}\right)^{2T}
+$$
+
+**Quarterly:**
+
+$$
+A = P\left(1+\frac{R}{400}\right)^{4T}
+$$
+
+**General Compounding:**
+
+$$
+A = P\left(1+\frac{R}{100n}\right)^{nT}
+$$
+
+**Depreciation:**
+
+$$
+V = P\left(1-\frac{R}{100}\right)^T
+$$
+
+**Appreciation:**
+
+$$
+V = P\left(1+\frac{R}{100}\right)^T
+$$
+
+---
+
+## H. WHAT TO MEMORISE FIRST (PSC/HCA PRIORITY)
+
+1. Simple Interest formula: $SI = \frac{PRT}{100}$
+2. Formulas for Principal, Rate and Time.
+3. Amount formula: $A = P + SI$
+4. Compound Interest amount formula.
+5. Difference between SI and CI for 2 years.
+6. Half-yearly and quarterly compounding.
+7. Depreciation formula.
+8. Time required to double money under SI.
+
+---
+
+## 30-SECOND REVISION
+
+| Topic | Formula |
+|---|---|
+| Simple Interest | $SI = \frac{PRT}{100}$ |
+| SI Amount | $A = P + SI$ |
+| CI Amount | $A = P(1+\frac{R}{100})^T$ |
+| Compound Interest | $CI = A - P$ |
+| Half-Yearly | $A = P(1+\frac{R}{200})^{2T}$ |
+| Quarterly | $A = P(1+\frac{R}{400})^{4T}$ |
+| Depreciation | $V = P(1-\frac{R}{100})^T$ |
+| CI - SI (2 years) | $P(\frac{R}{100})^2$ |
+| SI Doubling Time | $T = \frac{100}{R}$ |
+
+### Practice Checklist
+
+- [ ] Simple Interest
+- [ ] Finding Principal
+- [ ] Finding Rate
+- [ ] Finding Time
+- [ ] Compound Interest (2 years)
+- [ ] Compound Interest (3 years)
+- [ ] Difference between CI and SI
+- [ ] Half-Yearly Compounding
+- [ ] Quarterly Compounding
+- [ ] Depreciation
+
 
 ## **A. BASIC TERMS**
 
@@ -1289,3 +1963,5 @@ Do not confuse CI with the total amount.
 - Half-Yearly Compounding
 - Quarterly Compounding
 - Depreciation
+
+*This version retains your original topics and solved examples, while removing unnecessary spacing and making the formulas, tables and revision sections consistent.*
