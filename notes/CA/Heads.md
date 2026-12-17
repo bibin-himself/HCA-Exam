@@ -86,3 +86,24 @@
 
 | 12  | Advocate General of State (Kerala)              | 165     | K. Jaju Babu               |
 
+| 13  | Deputy Solicitor General of India (DSGI) of KHC |         | O.M. Shalina               | 1st woman in Kerala
+
+
+
+
+
+
+| 14  | Governor of Kerala                              | 153            | Om Prakash Mathur     |
+
+| 15  | Chief Justice of the High Court of Kerala       | 214 & 217      | Soumen Sen            |
+
+| 16  | State Election Commissioner                     | 243K & 243ZA   | N. Seshadrinathan     |
+
+| 17  | Director General of Prosecution                 | Sec 20 BNSS    | T. Asaf Ali           | 
+
+| 18  | Kerala Lok Ayukta                               | KL Act 1999    | Jst. N. Anil Kumar    |
+
+| 19  | State Chief Information Commissioner            | RT Act 2005    | V. Hari Nair          |
+
+| 20  | Chairperson, State Human Rights Commission      |                | Jst. Alexander Thomas |
+

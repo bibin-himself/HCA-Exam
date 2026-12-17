@@ -1,6 +1,6 @@
 
 
-# **2. GENERAL KNOWLEDGE: DPSP, FUNDAMENTAL DUTIES & KEY CONSTITUTIONAL AMENDMENTS**
+# 1. GENERAL KNOWLEDGE: DPSP, FUNDAMENTAL DUTIES & KEY CONSTITUTIONAL AMENDMENTS**
 
 ## **A. DIRECTIVE PRINCIPLES OF STATE POLICY (DPSP)**
 
@@ -38,9 +38,9 @@
 
 Traditionally classified into three groups (not an express classification in the Constitution):
 
-1. **Socialist Principles**
-2. **Gandhian Principles**
-3. **Liberal-Intellectual Principles**
+1. **Socialist Principles** - 38, 39, 39A, 41, 42, 43, 43A, 47
+2. **Gandhian Principles**  - 40, 43, 43B, 46, 47, 48
+3. **Liberal-Intellectual Principles**  - 44, 45, 48, 48A, 49, 50, 51
 
 ## **5. Important Articles of DPSP (36–51)**
 
@@ -49,7 +49,7 @@ Traditionally classified into three groups (not an express classification in the
 | **36**  | Definition of State                                                                           |
 | **37**  | Application and importance of DPSPs                                                           |
 | **38**  | Welfare of people; reduction of inequalities                                                  |
-| **39**  | Adequate livelihood; equal pay; distribution of resources; prevention of wealth concentration |
+| **39**  | Adequate livelihood; equal pay; distribution of resources(39(b)); prevention of wealth concentration (39(c))|
 | **39A** | Equal justice and free legal aid                                                              |
 | **40**  | Organisation of village panchayats                                                            |
 | **41**  | Right to work, education and public assistance within the State's economic capacity           |
@@ -91,7 +91,7 @@ Traditionally classified into three groups (not an express classification in the
 
 **Article 44 – Uniform Civil Code**
 
-\- Seeks a uniform civil code for citizens throughout India.
+- Seeks a uniform civil code for citizens throughout India.
 
 **Article 45 – Early Childhood Care**
 
@@ -107,7 +107,7 @@ Traditionally classified into three groups (not an express classification in the
 
 **Article 50 – Separation of Judiciary**
 
-\- Separation of judiciary from executive in public services of the State.
+- Separation of judiciary from executive in public services of the State.
 
 **Article 51 – International Peace**
 
@@ -244,33 +244,28 @@ HIGH-PRIORITY EXAM REVISION
 
 ## **3. The 42nd Constitutional Amendment, 1976**
 
-
-
 Very Important
 
 **Nickname: Mini Constitution**
-
-
-
 Called the Mini Constitution because it introduced extensive changes.
 
 **Important provisions:**
 
-1\. Added three words to the Preamble:
+1. Added three words to the Preamble:
 
 - Socialist
 - Secular
 - Integrity
 
-2\. Added **Part IVA and Article 51A** – Fundamental Duties.
+2. Added **Part IVA and Article 51A** – Fundamental Duties.
 
-3\. Added **Article 39A** – Equal justice and free legal aid.
+3. Added **Article 39A** – Equal justice and free legal aid.
 
-4\. Added **Article 43A** – Workers' participation in management of industries.
+4. Added **Article 43A** – Workers' participation in management of industries.
 
-5\. Added **Article 48A** – Protection of environment.
+5. Added **Article 48A** – Protection of environment.
 
-6\. Made important changes to the relationship between Parliament and the judiciary.
+6. Made important changes to the relationship between Parliament and the judiciary.
 
 **Important clarification:**
 
@@ -415,7 +410,7 @@ Use this section for quick revision before attempting MCQs.
 
 
 
-# **1. ENGLISH: PRONOUNS**
+# 2. ENGLISH: PRONOUNS  -------------------------------------
 
 ## **A. Meaning and Definition**
 
@@ -519,7 +514,7 @@ Do not use myself as a substitute for I or me.
 
 ### **4. Demonstrative Pronouns**
 
-\- Used to point out particular persons or things.
+- Used to point out particular persons or things.
 
 | Pronoun | Number   | Distance |
 | ------- | -------- | -------- |
@@ -539,7 +534,7 @@ Do not use myself as a substitute for I or me.
 
 ### **5. Interrogative Pronouns**
 
-\- Used to ask questions.
+- Used to ask questions.
 
 | Pronoun | Usage                 |
 | ------- | --------------------- |
@@ -571,7 +566,7 @@ Examples:
 
 ### **6. Relative Pronouns**
 
-\- Used to connect a subordinate clause to a noun or pronoun (antecedent).
+- Used to connect a subordinate clause to a noun or pronoun (antecedent).
 
 | Pronoun | Usage                       |
 | ------- | --------------------------- |
@@ -598,7 +593,7 @@ Examples:
 
 ### **7. Indefinite Pronouns**
 
-\- Refer to persons or things without specifying exactly who or what.
+- Refer to persons or things without specifying exactly who or what.
 
 **Important examples:**
 
@@ -664,7 +659,7 @@ Correct: One should respect one's parents.
 
 ### **Rule 3: Between**
 
-\- Use the objective case after a preposition.
+- Use the objective case after a preposition.
 
 Incorrect: Between you and I.
 
@@ -672,7 +667,7 @@ Correct: Between you and me.
 
 ### **Rule 4: Let**
 
-\- Use the objective case after let.
+- Use the objective case after let.
 
 Examples:
 
@@ -798,7 +793,7 @@ He is the only one of the students who **works** hard.
 
 
 
-# 3. MATHEMATICS: SIMPLE INTEREST (SI) & COMPOUND INTEREST (CI)
+# 3. MATHEMATICS: SIMPLE INTEREST (SI) & COMPOUND INTEREST (CI) -------------------------------------
 
 ## A. BASIC TERMS
 
@@ -1474,7 +1469,7 @@ $$
 - [ ] Depreciation
 
 
-## **A. BASIC TERMS**
+### **A. BASIC TERMS**
 
 | Term              | Meaning                                        |
 | ----------------- | ---------------------------------------------- |
@@ -1490,7 +1485,7 @@ $$
 - Time should be expressed in years unless otherwise stated.
 - Amount = Principal + Interest.
 
-## **B. SIMPLE INTEREST (SI)**
+### **B. SIMPLE INTEREST (SI)**
 
 ### **1. Meaning**
 
@@ -1609,7 +1604,7 @@ Example: At 10% SI:
 
 \\[ T=\frac{100}{10}=\boxed{10\text{ years}} \\]
 
-## **C. COMPOUND INTEREST (CI)**
+### **C. COMPOUND INTEREST (CI)**
 
 ### **1. Meaning**
 
@@ -1703,7 +1698,7 @@ Example: P = ₹10,000 and R = 10%.
 
 Remember: This shortcut is specifically for three years of annual compounding.
 
-## **D. DIFFERENT TYPES OF COMPOUNDING**
+### **D. DIFFERENT TYPES OF COMPOUNDING**
 
 ### **1. Half-Yearly Compounding**
 
@@ -1769,7 +1764,7 @@ Where:
 - T = Time in years
 - n = Number of compounding periods per year
 
-## **E. DEPRECIATION**
+### **E. DEPRECIATION**
 
 ### **1. Meaning**
 
@@ -1814,7 +1809,7 @@ Question: A machine worth ₹20,000 depreciates at 10% annually. Find its value 
 
 \\[ V=P\left(1-\frac{R}{100}\right)^T \\]
 
-## **F. IMPORTANT SI & CI EXAM TRAPS**
+### **F. IMPORTANT SI & CI EXAM TRAPS**
 
 ### **1. Convert Months into Years**
 
@@ -1874,7 +1869,7 @@ Identify what the question asks for:
 
 Do not confuse CI with the total amount.
 
-## **G. COMPLETE FORMULA REVISION SHEET**
+### **G. COMPLETE FORMULA REVISION SHEET**
 
 ### **1. Simple Interest**
 
@@ -1926,7 +1921,7 @@ Do not confuse CI with the total amount.
 
 \\[ V=P\left(1+\frac{R}{100}\right)^T \\]
 
-## **H. WHAT TO MEMORISE FIRST (PSC/HCA PRIORITY)**
+### **H. WHAT TO MEMORISE FIRST (PSC/HCA PRIORITY)**
 
 1. Simple Interest formula: \\(SI=\frac{PRT}{100}\\)
 2. Formulas for Principal, Rate and Time.
