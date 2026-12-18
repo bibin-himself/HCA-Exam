@@ -255,7 +255,7 @@ Used with uncountable nouns.
 
 - There is little hope. (Almost no hope)
 - There is a little hope. (Some hope)
-- The little money I had was spent. (The entire small amount)
+- The little money I had was spent. (The entire small amount, he had, that was left, we possessed)
 
 #### Rule 6: Few, A Few and The Few
 

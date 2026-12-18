@@ -1,4 +1,4 @@
-# **1. ENGLISH: TENSES I – PRESENT TENSES**
+# **1. ENGLISH: TENSES I – PRESENT TENSES** ---------------------------------------------------
 
 ## **A. INTRODUCTION TO TENSES**
 
@@ -508,47 +508,47 @@ Some verbs can be used in continuous forms when their meanings change.
 
 ## **H. IMPORTANT EXAM RULES AND COMMON ERRORS**
 
-1\. After **do, does and did**, use V1.
+1. After **do, does and did**, use V1.
 
 - Incorrect: Does he goes?
 - Correct: Does he go?
 
-2\. After **has and have** in the Present Perfect, use V3.
+2. After **has and have** in the Present Perfect, use V3.
 
 - Incorrect: She has went.
 - Correct: She has gone.
 
-3\. After **am, is and are** in the Present Continuous, use V1 + ing.
+3. After **am, is and are** in the Present Continuous, use V1 + ing.
 
 - Incorrect: He is play.
 - Correct: He is playing.
 
-4\. Use **has** with third-person singular subjects.
+4. Use **has** with third-person singular subjects.
 
 - He has completed the work.
 
-5\. Use **have** with I, we, you and they.
+5. Use **have** with I, we, you and they.
 
 - They have completed the work.
 
-6\. Do not use the Present Perfect with a finished past-time expression.
+6. Do not use the Present Perfect with a finished past-time expression.
 
 - Incorrect: I have seen him yesterday.
 - Correct: I saw him yesterday.
 
-7\. Use **since** for a starting point and **for** for a duration.
+7. Use **since** for a starting point and **for** for a duration.
 
-8\. Do not normally use stative verbs in continuous forms.
+8. Do not normally use stative verbs in continuous forms.
 
 - Incorrect: I am liking this book.
 - Correct: I like this book.
 
-9\. Do not add -s/-es to the main verb after does.
+9. Do not add -s/-es to the main verb after does.
 
 - Incorrect: She does not writes.
 - Correct: She does not write.
 
-10\. In the Simple Present, the verb takes -s/-es with third-person singular subjects.
+10. In the Simple Present, the verb takes -s/-es with third-person singular subjects.
 
 - He plays.
 - She watches.
@@ -596,8 +596,15 @@ Some verbs can be used in continuous forms when their meanings change.
 
 
 
-Note:1
-# **2. GENERAL KNOWLEDGE: INDIAN JUDICIARY**
+----------------------------------------------------------------------
+
+
+
+
+
+
+
+# **2. GENERAL KNOWLEDGE: INDIAN JUDICIARY** ---------------------------------------------------
 
 **Topics:** Supreme Court, High Courts, Kerala High Court and Lok Adalat.
 
@@ -700,7 +707,7 @@ Note:1
 | 2009 | 31       |
 | 2019 | 34       |
 
-\- Present sanctioned strength: **34 judges, including CJI**.
+- Present sanctioned strength: **34 judges, including CJI**.
 
 ### **2. Appointment of Judges**
 
@@ -743,7 +750,7 @@ Procedure:
 3. Both Houses must pass the motion separately in the same session.
 4. President issues removal order.
 
-\- Commonly called impeachment of judges.
+- Commonly called impeachment of judges.
 
 ### **5. Jurisdiction and Powers**
 
@@ -782,7 +789,7 @@ Procedure:
 
 **5. Review Jurisdiction – Article 137**
 
-\- SC can review its own judgments and orders.
+- SC can review its own judgments and orders.
 
 **6. Court of Record – Article 129**
 
@@ -791,7 +798,7 @@ Procedure:
 
 **7. Complete Justice – Article 142**
 
-\- Can pass orders necessary to do complete justice in matters before it.
+- Can pass orders necessary to do complete justice in matters before it.
 
 **Other important provisions:**
 
@@ -884,11 +891,11 @@ A person must:
 
 **3. Appellate Jurisdiction**
 
-\- Hears civil and criminal appeals against subordinate courts and tribunals as provided by law.
+- Hears civil and criminal appeals against subordinate courts and tribunals as provided by law.
 
 **4. Supervisory Jurisdiction – Article 227**
 
-\- Superintendence over subordinate courts and tribunals within territorial jurisdiction, subject to constitutional exceptions.
+- Superintendence over subordinate courts and tribunals within territorial jurisdiction, subject to constitutional exceptions.
 
 **5. Court of Record – Article 215**
 
@@ -897,11 +904,11 @@ A person must:
 
 **6. Judicial Review**
 
-\- Examines constitutional validity of laws and executive actions.
+- Examines constitutional validity of laws and executive actions.
 
 **7. Control over Subordinate Courts – Article 235**
 
-\- Controls posting, promotion and leave of judicial officers, as constitutionally provided.
+- Controls posting, promotion and leave of judicial officers, as constitutionally provided.
 
 ### **6. Other Important Facts**
 
@@ -951,7 +958,7 @@ A person must:
 
 **Justice K.T. Koshi**
 
-\- First Chief Justice of Kerala High Court.
+- First Chief Justice of Kerala High Court.
 
 **Justice Anna Chandy**
 
@@ -973,7 +980,7 @@ A person must:
 
 **Justice V.R. Krishna Iyer**
 
-\- Noted former judge of Kerala High Court and Supreme Court.
+- Noted former judge of Kerala High Court and Supreme Court.
 
 ### **3. Strength of Kerala High Court**
 
@@ -1071,7 +1078,7 @@ A person must:
 6. Hospitals and dispensaries.
 7. Insurance services.
 
-\- Monetary jurisdiction limit: ₹1 crore, under the applicable statutory provision.
+- Monetary jurisdiction limit: ₹1 crore, under the applicable statutory provision.
 
 **D. Mobile Lok Adalat**
 
@@ -1185,9 +1192,15 @@ Lok Adalat has certain powers of a civil court:
 
 
 
+----------------------------------------------------------------------
 
 
-# **MATHEMATICS: AVERAGES**
+
+
+
+
+
+# **MATHEMATICS: AVERAGES** ---------------------------------------------------
 
 ## **PRIORITY 1: MUST MEMORISE**
 
@@ -1431,13 +1444,18 @@ Average = (5 + 25) / 2 = **15**
 
 
 
+----------------------------------------------------------------------
 
 
 
 
 
 
-# **HCA Descriptive English: Essay Writing Cheat Sheet**
+
+
+
+
+# **HCA Descriptive English: Essay Writing Cheat Sheet** ---------------------------------------------------
 
 Quick revision sheet | 250-word essay | 15-minute target
 
@@ -1612,7 +1630,7 @@ Summarise the main idea and end positively.
 
 ## **6. 15-Minute Essay Strategy**
 
-# **15 minutes**
+## **15 minutes**
 
 | Time       | Task                                   |
 | ---------- | -------------------------------------- |
