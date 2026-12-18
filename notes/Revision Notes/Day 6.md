@@ -1037,11 +1037,15 @@ Example:
 
 
 
+
+
 # **PART 3: MATHEMATICS**
 
 ## **TIME AND WORK**
 
-# **A. BASIC CONCEPTS**
+# **PRIORITY 1 – MUST MEMORISE**
+
+### **1. Basic Concepts**
 
 Time and Work problems are based on three factors:
 
@@ -1058,20 +1062,21 @@ Work = Efficiency × Time
 - If A completes a work in 10 days, A's one-day work = 1/10.
 - If B completes a work in 5 days, B's one-day work = 1/5.
 
-**Important relationship:**
+**Important relationships:**
 
 - More efficiency → Less time.
 - Less efficiency → More time.
 - Work is directly proportional to efficiency and time.
+- Time is inversely proportional to efficiency.
 
-# **B. BASIC FORMULAS**
+### **2. Basic Formulas**
 
 1. A's one-day work = 1/x (if A completes work in x days).
 2. B's one-day work = 1/y (if B completes work in y days).
 3. Combined one-day work = 1/x + 1/y.
 4. Time taken together = xy/(x+y).
 5. Efficiency = Work/Time.
-6. Time is inversely proportional to efficiency.
+6. Time ratio = Inverse of efficiency ratio.
 
 **Efficiency and time ratio:**
 
@@ -1080,9 +1085,61 @@ If A is twice as efficient as B:
 - Efficiency ratio A:B = 2:1.
 - Time ratio A:B = 1:2.
 
-# **C. TYPES OF PROBLEMS**
+### **3. Men and Days**
 
-### **Type 1: A and B Working Together**
+When the number of workers changes:
+
+**Formula:** M₁ × D₁ = M₂ × D₂
+
+**Condition:** Same amount of work, equal efficiency and constant working hours per day.
+
+**Example:** 10 men complete a work in 12 days. How many days will 15 men take?
+
+10 × 12 = 15 × D
+
+D = 120/15 = 8 days.
+
+**Answer: 8 days**
+
+### **4. Men, Days and Hours**
+
+**Formula:** M₁ × D₁ × H₁ = M₂ × D₂ × H₂
+
+**Example:** 10 men working 6 hours daily complete a work in 12 days. How many days will 15 men working 8 hours daily take?
+
+10 × 12 × 6 = 15 × D × 8
+
+D = 720/120 = 6 days.
+
+**Answer: 6 days**
+
+**Remember:** More men or more working hours generally reduce the number of days.
+
+### **5. Pipes and Cisterns**
+
+Based on the same principle as Time and Work.
+
+- Inlet pipe → Fills the tank (positive work).
+- Outlet pipe → Empties the tank (negative work).
+
+**Rules:**
+
+- Both filling pipes → Add their work rates.
+- One filling and one emptying pipe → Subtract their work rates.
+
+**Example:** One pipe fills a tank in 6 hours and another empties it in 12 hours. Find the time taken together.
+
+Net work = 1/6 − 1/12
+
+\= (2 − 1)/12
+
+\= 1/12
+
+**Answer: 12 hours**
+
+# **PRIORITY 2 – UNDERSTAND**
+
+### **1. A and B Working Together**
 
 **Example:** A completes a work in 10 days and B in 15 days. Find the time taken together.
 
@@ -1092,11 +1149,15 @@ B's one-day work = 1/15
 
 Combined work:
 
-\\[ \frac{1}{10}+\frac{1}{15} =\frac{3+2}{30} =\frac{5}{30} =\frac{1}{6} \\]
+1/10 + 1/15
+
+\= (3 + 2)/30
+
+\= 5/30 = 1/6
 
 **Answer: 6 days**
 
-### **Type 2: Efficiency Ratio**
+### **2. Efficiency Ratio**
 
 **Example:** A is twice as efficient as B. If B completes the work in 20 days, find A's time.
 
@@ -1107,7 +1168,7 @@ A's time = 20/2 = 10 days.
 
 **Answer: 10 days**
 
-### **Type 3: Finding Individual Time**
+### **3. Finding Individual Time**
 
 **Example:** A and B together complete a work in 6 days. A alone completes it in 10 days. Find B's time.
 
@@ -1117,11 +1178,15 @@ A's one-day work = 1/10
 
 B's one-day work:
 
-\\[ \frac{1}{6}-\frac{1}{10} =\frac{5-3}{30} =\frac{2}{30} =\frac{1}{15} \\]
+1/6 − 1/10
+
+\= (5 − 3)/30
+
+\= 2/30 = 1/15
 
 **Answer: 15 days**
 
-### **Type 4: Alternate-Day Work**
+### **4. Alternate-Day Work**
 
 **Example:** A completes a work in 10 days and B in 15 days. They work on alternate days, starting with A.
 
@@ -1131,72 +1196,25 @@ B's one-day work = 1/15
 
 Work in 2 days:
 
-\\[ \frac{1}{10}+\frac{1}{15}=\frac{1}{6} \\]
+1/10 + 1/15 = 1/6
 
 Work in 10 days (5 cycles):
 
-\\[ 5\times\frac{1}{6}=\frac{5}{6} \\]
+5 × 1/6 = 5/6
 
 Remaining work = 1/6.
 
-11th day: A completes 1/10.
+**11th day:** A completes 1/10.
 
 Remaining work:
 
-\\[ \frac{1}{6}-\frac{1}{10}=\frac{1}{15} \\]
+1/6 − 1/10 = 1/15
 
-12th day: B completes the remaining work.
+**12th day:** B completes the remaining work.
 
 **Answer: 12 days**
 
-### **Type 5: Men and Days**
-
-When the number of workers changes:
-
-\\[ M_1D_1=M_2D_2 \\]
-
-**Condition:** Same amount of work, equal efficiency and constant working hours per day.
-
-**Example:** 10 men complete a work in 12 days. How many days will 15 men take?
-
-\\[ 10\times12=15\times D \\]
-
-\\[ D=\frac{120}{15}=8 \\]
-
-**Answer: 8 days**
-
-### **Type 6: Men, Days and Hours**
-
-**Formula:**
-
-\\[ M_1D_1H_1=M_2D_2H_2 \\]
-
-**Example:** 10 men working 6 hours daily complete a work in 12 days. How many days will 15 men working 8 hours daily take?
-
-\\[ 10\times12\times6=15\times D\times8 \\]
-
-\\[ D=\frac{720}{120}=6 \\]
-
-**Answer: 6 days**
-
-**Remember:** More men or more working hours generally reduce the number of days.
-
-### **Type 7: Pipes and Cisterns**
-
-Based on the same principle as Time and Work.
-
-- Inlet pipe → Fills the tank (positive work).
-- Outlet pipe → Empties the tank (negative work).
-
-**Example:** One pipe fills a tank in 6 hours and another empties it in 12 hours. Find the time taken together.
-
-\\[ \frac{1}{6}-\frac{1}{12} =\frac{2-1}{12} =\frac{1}{12} \\]
-
-**Answer: 12 hours**
-
-**Important:** If both pipes are filling, add their work rates. If one fills and the other empties, subtract.
-
-### **Type 8: Wages and Work**
+### **5. Wages and Work**
 
 Wages are distributed according to the amount of work done.
 
@@ -1209,32 +1227,15 @@ Wages are distributed according to the amount of work done.
 
 Total parts = 2 + 3 = 5.
 
-A's share:
+A's share = 500 × 2/5 = ₹200.
 
-\\[ 500\times\frac{2}{5}=₹200 \\]
-
-B's share:
-
-\\[ 500\times\frac{3}{5}=₹300 \\]
+B's share = 500 × 3/5 = ₹300.
 
 **Answer: A = ₹200; B = ₹300.**
 
-# **D. IMPORTANT FORMULA REVISION**
+# **PRIORITY 3 – READ ONCE**
 
-| Situation           | Formula                     |
-| ------------------- | --------------------------- |
-| A's one-day work    | 1/x                         |
-| B's one-day work    | 1/y                         |
-| Together            | 1/x + 1/y                   |
-| Together time       | xy/(x+y)                    |
-| Efficiency          | Work/Time                   |
-| Time ratio          | Inverse of efficiency ratio |
-| Men and days        | M₁D₁ = M₂D₂                 |
-| Men, days and hours | M₁D₁H₁ = M₂D₂H₂             |
-| Work                | Efficiency × Time           |
-| Wages               | Proportional to work done   |
-
-# **E. COMMON EXAM TRAPS**
+### **1. Common Exam Traps**
 
 1. Never add the number of days directly when two people work together. Add their one-day work.
 2. Always calculate one-day work first.
@@ -1245,29 +1246,30 @@ B's share:
 7. When workers have different efficiencies, account for efficiency as well.
 8. In alternate-day questions, check who works on the final day.
 9. In wage problems, distribute according to work done, not simply the number of workers.
-10. Men-days-hours formulas apply only when the work and worker efficiencies are appropriately accounted for.
+10. Men-days-hours formulas require the workers' efficiencies and working conditions to be appropriately accounted for.
 
-# **F. PRIORITY REVISION**
-
-### **Priority 1 – Must memorise**
-
-- One-day work.
-- Combined work.
-- Efficiency and time ratio.
-- Men-days formula.
-- Men-days-hours formula.
-- Pipes and cisterns (positive and negative work).
-
-### **Priority 2 – Understand**
-
-- Alternate-day work.
-- Finding individual efficiency and time.
-- Wages and work.
-
-### **Priority 3 – Practise**
+### **2. Important Practice Areas**
 
 - Mixed problems involving workers, hours and efficiency.
 - Questions involving different efficiency levels.
 - Combined work and alternate-day problems.
+- Pipes with multiple inlet and outlet combinations.
 
-**My recommendation:** Practise Types 1, 3, 5 and 6 first. They establish the basic calculations needed for most other Time and Work problems.
+# **QUICK FORMULA REVISION**
+
+| Situation           | Formula                     |
+| ------------------- | --------------------------- |
+| A's one-day work    | 1/x                         |
+| B's one-day work    | 1/y                         |
+| Combined work       | 1/x + 1/y                   |
+| Time taken together | xy/(x+y)                    |
+| Efficiency          | Work/Time                   |
+| Time ratio          | Inverse of efficiency ratio |
+| Men and days        | M₁D₁ = M₂D₂                 |
+| Men, days and hours | M₁D₁H₁ = M₂D₂H₂             |
+| Work                | Efficiency × Time           |
+| Wages               | Proportional to work done   |
+| Inlet pipe          | Positive work               |
+| Outlet pipe         | Negative work               |
+
+**Revision recommendation:** First memorise the formulas, then practise combined work, individual time, men-days and men-days-hours problems. These provide the foundation for the remaining question types.
