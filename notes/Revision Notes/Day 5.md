@@ -624,9 +624,9 @@ Some verbs can be used in continuous forms when their meanings change.
 
 **Important features:**
 
-1. Independent Judiciary – Functions independently.
-2. Integrated Judiciary – Single judicial system throughout India.
-3. Judicial Review – Examines constitutional validity of laws and executive actions.
+1. Independent Judiciary    – Functions independently.
+2. Integrated Judiciary     – Single judicial system throughout India.
+3. Judicial Review          – Examines constitutional validity of laws and executive actions.
 4. Guardian of Constitution – Protects constitutional principles.
 5. Protection of Fundamental Rights – Enforces Fundamental Rights.
 6. Rule of Law – Everyone is subject to law.
@@ -1326,9 +1326,9 @@ A person travels equal distances at 40 km/h and 60 km/h.
 
 Average speed = (2 × 40 × 60) / (40 + 60)
 
-\= 4800 / 100
+= 4800 / 100
 
-\= **48 km/h**
+= **48 km/h**
 
 **Remember:** For unequal distances, use total distance divided by total time. Do not simply take the arithmetic average of the speeds.
 

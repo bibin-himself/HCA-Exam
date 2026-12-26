@@ -16,28 +16,28 @@
 | Article | Subject                                         |
 | ------- | ----------------------------------------------- |
 | 152     | Definition                                      |
-| 153     | Governor                                        |
-| 154     | Executive power of State                        |
-| 155     | Appointment of Governor                         |
-| 156     | Term of Governor                                |
-| 157     | Qualifications of Governor                      |
+| 153     | Governor                                        |-
+| 154     | Executive power of State                        | -
+| 155     | Appointment of Governor                         |-
+| 156     | Term of Governor                                | -
+| 157     | Qualifications of Governor                      | -
 | 158     | Conditions of Governor's office                 |
-| 161     | Pardoning power of Governor                     |
-| 163     | Council of Ministers to aid and advise Governor |
-| 164     | Chief Minister and Ministers                    |
-| 167     | Duties of Chief Minister towards Governor       |
+| 161     | Pardoning power of Governor                     |-
+| 163     | Council of Ministers to aid and advise Governor |-
+| 164     | Chief Minister and Ministers                    |-
+| 167     | Duties of Chief Minister towards Governor       | -
 | 168     | State Legislature                               |
-| 169     | Creation or abolition of Legislative Council    |
-| 170     | Legislative Assembly                            |
-| 171     | Legislative Council                             |
+| 169     | Creation or abolition of Legislative Council    |-
+| 170     | Legislative Assembly                            | -
+| 171     | Legislative Council                             | -
 | 172     | Duration of State Legislature                   |
 | 174     | Sessions of State Legislature                   |
 | 178     | Speaker and Deputy Speaker                      |
 | 191     | Disqualification of members                     |
-| 200     | Governor's assent to Bills                      |
+| 200     | Governor's assent to Bills                      |-
 | 201     | Bills reserved for President                    |
-| 202     | Annual Financial Statement (State Budget)       |
-| 213     | Governor's ordinance-making power               |
+| 202     | Annual Financial Statement (State Budget)       | -
+| 213     | Governor's ordinance-making power               |-
 | 214     | High Courts for States                          |
 
 ### **2. Governor (Articles 153–162)**
@@ -66,13 +66,13 @@
 
 **Powers of Governor**
 
-1\. **Executive**
+1. **Executive**
 
 - Appoints Chief Minister.
 - Appoints other Ministers on CM's advice.
 - Appoints Advocate General and State Election Commissioner.
 
-2\. **Legislative**
+2. **Legislative**
 
 - Summons and prorogues State Legislature.
 - Can dissolve Legislative Assembly.
@@ -80,12 +80,12 @@
 - Gives assent to Bills or reserves certain Bills for President.
 - Promulgates ordinances under Article 213.
 
-3\. **Financial**
+3. **Financial**
 
 - Money Bill requires prior recommendation of Governor.
 - Causes State Budget to be laid before Legislature – Article 202.
 
-4\. **Judicial**
+4. **Judicial**
 
 - Article 161: Can grant pardons, reprieves, respites, remissions, or suspend, remit or commute sentences relating to matters within State executive power.
 
@@ -727,20 +727,20 @@ Extremely important for MCQs
 
 
 
+----------------------------------------------------------------------
 
 
 
 
-
-# **PART 2: ENGLISH**
+# **PART 2: ENGLISH**  ---------------------------------------------------
 
 ## **TENSES II – PAST, FUTURE AND SEQUENCE OF TENSES**
 
-# **A. PAST TENSES**
+### **A. PAST TENSES**
 
 There are four types of past tense.
 
-### **1. Simple Past Tense**
+#### **1. Simple Past Tense**
 
 **Structure:** Subject + V2
 
@@ -769,17 +769,15 @@ Examples:
 - Did he go to school?
 
 
-
 Must memorise
+* Never use V2 after *did*.
 
-&#x20;Never use V2 after *did*.
-
-
-
-Incorrect: Did he went?\
+Incorrect: Did he went?
 Correct: Did he go?
 
-### **2. Past Continuous Tense**
+
+
+#### **2. Past Continuous Tense**
 
 **Structure:** Subject + was/were + V-ing
 
@@ -805,7 +803,7 @@ Correct: Did he go?
 - While + Past Continuous is common.
 - When + Simple Past commonly introduces an interrupting action.
 
-### **3. Past Perfect Tense**
+#### **3. Past Perfect Tense**
 
 **Structure:** Subject + had + V3
 
@@ -824,7 +822,7 @@ Correct: Did he go?
 
 Example: The patient had died before the doctor arrived.
 
-### **4. Past Perfect Continuous Tense**
+#### **4. Past Perfect Continuous Tense**
 
 **Structure:** Subject + had been + V-ing + since/for
 
@@ -844,11 +842,11 @@ Example: The patient had died before the doctor arrived.
 - Since → Starting point (since 2015, since Monday).
 - For → Period of time (for three hours, for two years).
 
-# **B. FUTURE TENSES**
+### **B. FUTURE TENSES**
 
 There are four types of future tense.
 
-### **1. Simple Future Tense**
+#### **1. Simple Future Tense**
 
 **Structure:** Subject + will + V1
 
@@ -868,7 +866,7 @@ There are four types of future tense.
 
 **Important rule:** Will + V1, never will + V2 or V-ing.
 
-### **2. Future Continuous Tense**
+#### **2. Future Continuous Tense**
 
 **Structure:** Subject + will be + V-ing
 
@@ -883,7 +881,7 @@ There are four types of future tense.
 - They will be travelling next week.
 - She will be waiting for you.
 
-### **3. Future Perfect Tense**
+#### **3. Future Perfect Tense**
 
 **Structure:** Subject + will have + V3
 
@@ -897,7 +895,7 @@ There are four types of future tense.
 
 **Signal words:** By tomorrow, by next week, by then, before.
 
-### **4. Future Perfect Continuous Tense**
+#### **4. Future Perfect Continuous Tense**
 
 **Structure:** Subject + will have been + V-ing + since/for
 
@@ -911,7 +909,7 @@ There are four types of future tense.
 - By next year, I will have been working here for five years.
 - By 6 PM, she will have been studying for four hours.
 
-# **C. QUICK TENSE REVISION TABLE**
+### **C. QUICK TENSE REVISION TABLE**
 
 | Tense                     | Structure              |
 | ------------------------- | ---------------------- |
@@ -924,13 +922,13 @@ There are four types of future tense.
 | Future Perfect            | Will have + V3         |
 | Future Perfect Continuous | Will have been + V-ing |
 
-# **D. SEQUENCE OF TENSES**
+### **D. SEQUENCE OF TENSES**
 
 **Meaning:** Sequence of tenses refers to the relationship between the tense of the main clause and the subordinate clause.
 
 High priority
 
-### **Rule 1: Main clause in Present or Future Tense**
+#### **Rule 1: Main clause in Present or Future Tense**
 
 The subordinate clause takes the appropriate tense according to the meaning. It does not have to change to the present or future tense.
 
@@ -940,7 +938,7 @@ Examples:
 - He says that he was ill.
 - He will say that he has completed the work.
 
-### **Rule 2: Main clause in Past Tense**
+#### **Rule 2: Main clause in Past Tense**
 
 The subordinate clause generally changes to a corresponding past tense when reporting a past-related statement.
 
@@ -951,17 +949,17 @@ Example:
 
 **Common tense changes:**
 
-| Direct Speech      | Indirect Speech |
-| ------------------ | --------------- |
-| Simple Present     | Simple Past     |
-| Present Continuous | Past Continuous |
-| Present Perfect    | Past Perfect    |
-| Simple Past        | Past Perfect    |
-| Will               | Would           |
-| Can                | Could           |
-| May                | Might           |
+| Direct Speech      | Indirect Speech | Indirect Speech                            |
+| ------------------ | --------------- | ------------------------------------------ |
+| Simple Present     | Simple Past     | write / writes → wrote                     |
+| Present Continuous | Past Continuous | am / is / are writing → was / were writing |
+| Present Perfect    | Past Perfect    | has / have written → had written           |
+| Simple Past        | Past Perfect    | wrote → had written                        |
+| Will               | Would           | will write → would write                   |
+| Can                | Could           | can write → could write                    |
+| May                | Might           | may write → might write                    |
 
-### **Rule 3: Universal Truths**
+#### **Rule 3: Universal Truths**
 
 Universal truths do not change tense, even when the reporting verb is in the past.
 
@@ -970,31 +968,31 @@ Examples:
 - The teacher said that the Earth revolves around the Sun.
 - He said that honesty is the best policy.
 
-### **Rule 4: Historical Facts**
+#### **Rule 4: Historical Facts**
 
 Historical facts do not necessarily change tense.
 
 Example:
 
-\- The teacher said that Gandhiji was born in 1869.
+- The teacher said that Gandhiji was born in 1869.
 
-### **Rule 5: Scientific Facts and Permanent Truths**
+#### **Rule 5: Scientific Facts and Permanent Truths**
 
 The present tense may remain unchanged.
 
 Example:
 
-\- He said that water boils at 100°C at standard atmospheric pressure.
+- He said that water boils at 100°C at standard atmospheric pressure.
 
-### **Rule 6: Statements Still True or Relevant**
+#### **Rule 6: Statements Still True or Relevant**
 
 The present tense may be retained if the statement is still true or relevant.
 
 Example:
 
-\- She said that she lives in Kochi.
+- She said that she lives in Kochi.
 
-# **E. IMPORTANT EXAM TRAPS**
+### **E. IMPORTANT EXAM TRAPS**
 
 1. **Did + V1**, not V2.
 2. **Had + V3** (Past Perfect).
@@ -1007,9 +1005,9 @@ Example:
 9. When commonly introduces an interrupting action in the Simple Past.
 10. By + future time often indicates Future Perfect when completion is emphasised.
 
-# **F. PRIORITY REVISION**
+### **F. PRIORITY REVISION**
 
-### **Priority 1 – Must memorise**
+#### **Priority 1 – Must memorise**
 
 - All eight tense structures.
 - Did + V1.
@@ -1018,14 +1016,14 @@ Example:
 - Since and For.
 - Sequence of tenses rules and common tense changes.
 
-### **Priority 2 – Understand**
+#### **Priority 2 – Understand**
 
 - Past Perfect vs Past Perfect Continuous.
 - Future Perfect vs Future Perfect Continuous.
 - Difference between When and While.
 - Exceptions to tense changes in reported speech.
 
-### **Priority 3 – Read once**
+#### **Priority 3 – Read once**
 
 - Less common signal words.
 - Additional examples and uses.
@@ -1037,9 +1035,11 @@ Example:
 
 
 
+----------------------------------------------------------------------
 
 
-# **PART 3: MATHEMATICS**
+
+# **PART 3: MATHEMATICS**  ---------------------------------------------------
 
 ## **TIME AND WORK**
 

@@ -31,12 +31,12 @@
 
 `// Major Works \\`
 `Vedadhikara Nirupanam`	    : Vedic learning is for all Hindus
- Pracheena Malayalam	    : Opposes Parasurama Myth
+ Pracheena Malayalam	      : Opposes Parasurama Myth
  Moksha Pradeepa Khandanam	: `Criticism of Brahmananda Sivayogi's work (Moksha Pradeepam)`
  Adi Bhasha	                : Important work (against sanskrit)
  Kristhumatha Chedhanam	    : Critique of Christianity
  Keralathile Desa Namangal	: Place name study
- Advaita Chinta Paddhati	: Philosophy
+ Advaita Chinta Paddhati	  : Philosophy
  Nijananda Vilasam	        : Spiritual work
  Jivakarunya Nirupanam	    : Compassion towards living beings
 

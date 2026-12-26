@@ -47,7 +47,7 @@
 1. **Equality before law:** British concept; no person is above the law.
 2. **Equal protection of laws:** American concept; equal treatment of people in similar circumstances.
 
-\- Applies to **all persons**, including foreigners.
+- Applies to **all persons**, including foreigners.
 
 ### **Article 15: Prohibition of Discrimination**
 
@@ -68,7 +68,7 @@ State shall not discriminate against citizens only on the grounds of:
 
 PSC Trap
 
-\- Place of birth is mentioned, **not place of residence**.
+- Place of birth is mentioned, **not place of residence**.
 
 ### **Article 16: Equality of Opportunity in Public Employment**
 
@@ -118,16 +118,16 @@ Citizens only
 
 Provides **3 protections**:
 
-1\. **No Ex-post Facto Criminal Law**
+1. **No Ex-post Facto Criminal Law**
 
 - Cannot be convicted for an act that was not an offence when committed.
 - Cannot receive a greater penalty than the one applicable at that time.
 
-2\. **No Double Jeopardy**
+2. **No Double Jeopardy**
 
 - No person shall be prosecuted and punished more than once for the same offence.
 
-3\. **No Self-incrimination**
+3. **No Self-incrimination**
 
 - An accused person cannot be compelled to be a witness against himself.
 
@@ -138,7 +138,7 @@ Provides **3 protections**:
 
 ### **Article 21: Protection of Life and Personal Liberty**
 
-\- No person shall be deprived of life or personal liberty except according to procedure established by law.
+- No person shall be deprived of life or personal liberty except according to procedure established by law.
 
 **Rights recognised through judicial interpretation:**
 
@@ -195,7 +195,7 @@ Prohibits:
 
 ### **Article 24: Prohibition of Child Labour**
 
-\- Prohibits employment of children below **14 years** in factories, mines and other hazardous employment.
+- Prohibits employment of children below **14 years** in factories, mines and other hazardous employment.
 
 **Related legislation:** Child and Adolescent Labour (Prohibition and Regulation) Act, 1986, amended in 2016.
 
@@ -350,7 +350,11 @@ Writs are formal orders issued by constitutional courts.
 | Kesavananda Bharati v. State of Kerala    | 1973 | Basic Structure Doctrine                                |
 | Maneka Gandhi v. Union of India           | 1978 | Expanded interpretation of Article 21                   |
 | Minerva Mills v. Union of India           | 1980 | Limited amending power; harmony between FR and DPSP     |
+| Indra Sawhney	                            | 1992 | Reservation and creamy layer                            |
+| S. R. Bommai	                            | 1994 | Limits on President's Rule                              |
+| Vishaka                                   | 1997 | Guidelines against workplace sexual harassment          |
 | Justice K.S. Puttaswamy v. Union of India | 2017 | Right to privacy recognised as a Fundamental Right      |
+
 
 ## **M. GK Quick Revision**
 

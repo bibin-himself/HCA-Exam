@@ -745,7 +745,7 @@ He is one of the students who **work** hard.
 
 Compare:
 
-He is the only one of the students who **works** hard.
+He is **the** only one of the students who **works** hard.
 
 - Who refers to the only one.
 - One = Singular.

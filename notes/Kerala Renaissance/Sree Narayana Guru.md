@@ -107,7 +107,7 @@
  > Translated by Guru
    Thirukkural          : Thiruvalluvar
    Ozhivil Odukkam      : Kannudaya Vallalar
-   Isavasyopanishath	: Upanishadic Text
+   Isavasyopanishath	  : Upanishadic Text
 
  
 
@@ -205,7 +205,7 @@
  1895           :	Met Dr. Palpu
 
  1903 May 15    :	SNDP
- 1904           :	Vivekodayam
+ 1904 May 13    :	Vivekodayam
 
  1912           :	Sarada Temple
  1913           :	Advaita Ashram (Aluva)
@@ -217,7 +217,7 @@
  1924           :	All Religions Conference
  1925 Mar 12    :	Gandhi Visit
  1927           :	First Statue in Thalassery
- 1928, Sep 20   :	Dharma Sangham & Samadhi
+ 1928 Sep 20    :	Dharma Sangham & Samadhi
 
  1967 Aug 21    :	Postal Stamp
  1999           :	Malayali of the Century (MM)

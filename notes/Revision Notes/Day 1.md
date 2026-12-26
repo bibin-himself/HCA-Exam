@@ -8,12 +8,12 @@
 
 ### 1. Historical Background
 
-| Year | Event / Important Fact |
-|---|---|
-| 1934 | M.N. Roy first proposed the idea of a Constituent Assembly. |
-| 1935 | Indian National Congress officially demanded a Constituent Assembly. |
+| Year | Event / Important Fact                                                 |
+|------|-------------------------------------------------------------------------
+| 1934 | M.N. Roy first proposed the idea of a Constituent Assembly. ind pat    |
+| 1935 | Indian National Congress officially demanded a Constituent Assembly.   |
 | 1940 | August Offer accepted the principle of constitution-making by Indians. |
-| 1942 | Cripps Mission proposed a constitution-making body. |
+| 1942 | Cripps Mission proposed a constitution-making body.                    |
 | 1946 | Cabinet Mission Plan led to the formation of the Constituent Assembly. |
 
 **Exam Traps:**
@@ -23,18 +23,19 @@
 
 ### 2. Constituent Assembly: Important Facts
 
-| Particular | Fact |
-|---|---|
-| First meeting | 9 December 1946 |
-| Temporary President | Dr. Sachchidananda Sinha |
-| Permanent President | Dr. Rajendra Prasad |
-| Vice-President | H.C. Mookherjee |
-| Constitutional Adviser | B.N. Rau |
-| Objective Resolution moved by | Jawaharlal Nehru |
-| Objective Resolution introduced | 13 December 1946 |
-| Objective Resolution adopted | 22 January 1947 |
-| Drafting Committee formed | 29 August 1947 |
-| Chairman of Drafting Committee | Dr. B.R. Ambedkar |
+| Particular                       | Fact                     |
+|----------------------------------|--------------------------|
+| Formed                           | 6 December 1946          |
+| First meeting                    | 9 December 1946          |
+| Temporary President              | Dr. Sachchidananda Sinha |
+| Permanent President              | Dr. Rajendra Prasad      |
+| Vice-President                   | H.C. Mookherjee          |
+| Constitutional Adviser           | B.N. Rau                 |  
+| Objective Resolution moved by    | Jawaharlal Nehru         |
+| Objective Resolution introduced  | 13 December 1946         |
+| Objective Resolution adopted     | 22 January 1947          |
+| Drafting Committee formed        | 29 August 1947           |
+| Chairman of Drafting Committee   | Dr. B.R. Ambedkar        |   
 
 ### 3. Important Committees
 
