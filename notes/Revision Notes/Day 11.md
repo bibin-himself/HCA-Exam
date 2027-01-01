@@ -9,120 +9,120 @@ Fixed prepositions are prepositions used after particular verbs, adjectives and 
 
 ### 1. Important verbs followed by prepositions
 
-| Verb | Preposition | Example |
-|---|---|---|
-| Abide | by | Abide by the rules. |
-| Abstain | from | Abstain from smoking. |
-| Accuse | of | Accused of theft. |
-| Accustom | to | Accustomed to hard work. |
-| Acquit | of | Acquitted of the charge. |
-| Adapt | to | Adapt to changes. |
-| Agree | with | Agree with a person. |
-| Agree | to | Agree to a proposal. |
-| Agree | on | Agree on a matter. |
-| Apologise | to | Apologise to someone. |
-| Apologise | for | Apologise for a mistake. |
-| Apply | for | Apply for a post. |
-| Apply | to | Apply to an authority. |
-| Approve | of | Approve of an action. |
-| Arrive | at | Arrive at a station. |
-| Arrive | in | Arrive in a country or city. |
-| Aspire | to | Aspire to greatness. |
-| Believe | in | Believe in God. |
-| Belong | to | Belong to a family. |
-| Blame | for | Blame someone for a mistake. |
-| Boast | of/about | Boast of achievements. |
-| Care | for | Care for someone. |
-| Compare | with | Compare two things. |
-| Compare | to | Compare something to something else. |
-| Complain | about | Complain about a problem. |
-| Complain | of | Complain of pain. |
-| Comply | with | Comply with the rules. |
-| Congratulate | on | Congratulate someone on success. |
-| Consist | of | Consists of five members. |
-| Contribute | to | Contribute to society. |
-| Deal | with | Deal with a problem. |
-| Deprive | of | Deprived of their rights. |
-| Depend | on/upon | Depend on others. |
-| Differ | from | Differ from others. |
-| Differ | with | Differ with someone. |
-| Dispose | of | Dispose of waste. |
-| Dream | of/about | Dream of success. |
-| Entrust | with | Entrusted with responsibility. |
-| Excel | in/at | Excel in studies. |
-| Insist | on | Insist on payment. |
-| Interfere | with | Interfere with someone's work. |
-| Interfere | in | Interfere in someone's affairs. |
-| Laugh | at | Laugh at someone. |
-| Listen | to | Listen to music. |
-| Object | to | Object to a proposal. |
-| Participate | in | Participate in a competition. |
-| Persist | in | Persist in an attempt. |
-| Prefer | to | Prefer tea to coffee. |
-| Prevent | from | Prevent someone from entering. |
-| Prohibit | from | Prohibited from entering. |
-| Provide | with | Provide someone with food. |
-| Provide | for | Provide for a family. |
-| Recover | from | Recover from illness. |
-| Refer | to | Refer to a book. |
-| Rely | on | Rely on someone. |
-| Remind | of | Remind me of my childhood. |
-| Result | in | Result in success. |
-| Result | from | Result from negligence. |
-| Succeed | in | Succeed in life. |
-| Suffer | from | Suffer from fever. |
-| Wait | for | Wait for someone. |
-| Warn | against | Warn against danger. |
-| Write | to | Write to someone. |
+|     Verb     | Preposition | Example |
+|--------------|----------|------------|
+| Abide        | by       | Abide by the rules. |
+| Abstain      | from     | Abstain from smoking. |
+| Accuse       | of       | Accused of theft. |
+| Accustom     | to       | Accustomed to hard work. |
+| Acquit       | of       | Acquitted of the charge. |
+| Adapt        | to       | Adapt to changes. |
+| Agree        | with     | Agree with a person. |
+| Agree        | to       | Agree to a proposal. |
+| Agree        | on       | Agree on a matter. |
+| Apologise    | to       | Apologise to someone. |
+| Apologise    | for      | Apologise for a mistake. |
+| Apply        | for      | Apply for a post. |
+| Apply        | to       | Apply to an authority. |
+| Approve      | of       | Approve of an action. |
+| Arrive       | at       | Arrive at a station. |
+| Arrive       | in       | Arrive in a country or city. |
+| Aspire       | to       | Aspire to greatness. |
+| Believe      | in       | Believe in God. |
+| Belong       | to       | Belong to a family. |
+| Blame        | for      | Blame someone for a mistake. |
+| Boast        | of/about | Boast of achievements. |
+| Care         | for      | Care for someone. |
+| Compare      | with     | Compare two things. |
+| Compare      | to       | Compare something to something else. |
+| Complain     | about    | Complain about a problem. |
+| Complain     | of       | Complain of pain. |
+| Comply       | with     | Comply with the rules. |
+| Congratulate | on       | Congratulate someone on success. |
+| Consist      | of       | Consists of five members. |
+| Contribute   | to       | Contribute to society. |
+| Deal         | with     | Deal with a problem. |
+| Deprive      | of       | Deprived of their rights. |
+| Depend       | on/upon  | Depend on others. |
+| Differ       | from     | Differ from others. |
+| Differ       | with     | Differ with someone. |
+| Dispose      | of       | Dispose of waste. |
+| Dream        | of/about | Dream of success. |
+| Entrust      | with     | Entrusted with responsibility. |
+| Excel        | in/at    | Excel in studies. |
+| Insist       | on       | Insist on payment. |
+| Interfere    | with     | Interfere with someone's work. |
+| Interfere    | in       | Interfere in someone's affairs. |
+| Laugh        | at       | Laugh at someone. |
+| Listen       | to       | Listen to music. |
+| Object       | to       | Object to a proposal. |
+| Participate  | in       | Participate in a competition. |
+| Persist      | in       | Persist in an attempt. |
+| Prefer       | to       | Prefer tea to coffee. |
+| Prevent      | from     | Prevent someone from entering. |
+| Prohibit     | from     | Prohibited from entering. |
+| Provide      | with     | Provide someone with food. |
+| Provide      | for      | Provide for a family. |
+| Recover      | from     | Recover from illness. |
+| Refer        | to       | Refer to a book. |
+| Rely         | on       | Rely on someone. |
+| Remind       | of       | Remind me of my childhood. |
+| Result       | in       | Result in success. |
+| Result       | from     | Result from negligence. |
+| Succeed      | in       | Succeed in life. |
+| Suffer       | from     | Suffer from fever. |
+| Wait         | for      | Wait for someone. |
+| Warn         | against  | Warn against danger. |
+| Write        | to       | Write to someone. |
 
 ### 2. Important adjectives followed by prepositions
 
 | Adjective | Preposition |
-|---|---|
-| Absent | from |
-| Accustomed | to |
-| Afraid | of |
-| Angry | with (a person) |
-| Angry | at (something) |
-| Ashamed | of |
-| Aware | of |
-| Capable | of |
-| Careful | about/with |
-| Certain | of/about |
+|-----------|-------------|
+| Absent       | from |
+| Accustomed   | to   |
+| Afraid       | of   |
+| Angry        | with (a person) |
+| Angry        | at (something) |
+| Ashamed      | of   |
+| Aware        | of   |
+| Capable      | of   |
+| Careful      | about/with |
+| Certain      | of/about |
 | Commensurate | with |
-| Conducive | to |
-| Different | from |
-| Eligible | for |
-| Entitled | to |
-| Famous | for |
-| Familiar | with |
-| Fond | of |
-| Free | from |
-| Full | of |
-| Good | at |
-| Grateful | to (a person) |
-| Grateful | for (something) |
-| Guilty | of |
-| Indifferent | to |
-| Interested | in |
-| Jealous | of |
-| Kind | to |
-| Married | to |
-| Opposed | to |
-| Pleased | with |
-| Polite | to |
-| Popular | with |
-| Proud | of |
-| Responsible | for |
-| Similar | to |
-| Sorry | for/about |
-| Superior | to |
-| Inferior | to |
-| Senior | to |
-| Junior | to |
-| Tired | of |
-| Useful | for |
-| Weak | in |
+| Conducive    | to |
+| Different    | from |
+| Eligible     | for |
+| Entitled     | to |
+| Famous       | for |
+| Familiar     | with |
+| Fond         | of |
+| Free         | from |
+| Full         | of |
+| Good         | at |
+| Grateful     | to (a person) |
+| Grateful     | for (something) |
+| Guilty       | of |
+| Indifferent  | to |
+| Interested   | in |
+| Jealous      | of |
+| Kind         | to |
+| Married      | to |
+| Opposed      | to |
+| Pleased      | with |
+| Polite       | to   |
+| Popular      | with |
+| Proud        | of   |
+| Responsible  | for  |
+| Similar      | to   |
+| Sorry        | for/about |
+| Superior     | to |
+| Inferior     | to |
+| Senior       | to |
+| Junior       | to |
+| Tired        | of |
+| Useful       | for |
+| Weak         | in  |
 
 ### 3. Important nouns followed by prepositions
 
@@ -137,8 +137,8 @@ Fixed prepositions are prepositions used after particular verbs, adjectives and 
 | Application | for |
 | Awareness | of |
 | Belief | in |
-| Cause | of |
-| Cure | for |
+| Cause  | of |
+| Cure   | for |
 | Demand | for |
 | Desire | for |
 | Difference | between |
@@ -148,21 +148,21 @@ Fixed prepositions are prepositions used after particular verbs, adjectives and 
 | Exception | to |
 | Experience | in |
 | Faith | in |
-| Fondness | for |
+| Fondness  | for |
 | Influence | on |
-| Interest | in |
+| Interest  | in |
 | Invitation | to |
-| Knowledge | of |
-| Need | for |
-| Objection | to |
+| Knowledge  | of |
+| Need       | for |
+| Objection  | to |
 | Opposition | to |
-| Reason | for |
+| Reason     | for |
 | Relationship | with |
-| Respect | for |
-| Solution | to |
-| Sympathy | for |
-| Threat | to |
-| Victim | of |
+| Respect      | for |
+| Solution     | to |
+| Sympathy     | for |
+| Threat  | to |
+| Victim  | of |
 
 ### 4. Important fixed expressions
 
@@ -204,12 +204,12 @@ Fixed prepositions are prepositions used after particular verbs, adjectives and 
 | Enter a room | Enter into a room (for simple entry) |
 | Discuss a matter | Discuss about a matter |
 | Resemble someone | Resemble with someone |
-| Reach a place | Reach to a place |
+| Reach a place    | Reach to a place |
 | Approach someone | Approach to someone |
-| Marry someone | Marry with someone |
-| Accompany someone | Accompany with someone |
+| Marry someone    | Marry with someone |
+| Accompany someone   | Accompany with someone |
 | Emphasise something | Emphasise on something |
-| Mention something | Mention about something |
+| Mention something   | Mention about something |
 | Return home | Return back home |
 | Comprise five parts | Comprise of five parts |
 | Deprive someone of rights | Deprive someone from rights |
@@ -278,23 +278,23 @@ Fixed prepositions are prepositions used after particular verbs, adjectives and 
 
 **Important leaders and centres**
 
-| Leader | Centre |
-|---|---|
+| Leader          | Centre          |
+|-----------------|-----------------|
 | Bahadur Shah II | Delhi |
-| Nana Sahib | Kanpur |
-| Tantia Tope | Kanpur and Central India |
+| Nana Sahib      | Kanpur |
+| Tantia Tope     | Kanpur and Central India |
 | Rani Lakshmibai | Jhansi |
 | Begum Hazrat Mahal | Lucknow |
-| Kunwar Singh | Jagdishpur, Bihar |
+| Kunwar Singh       | Jagdishpur, Bihar |
 | Bakht Khan | Delhi |
 | Maulvi Ahmadullah Shah | Faizabad |
-| Khan Bahadur Khan | Bareilly |
+| Khan Bahadur Khan      | Bareilly |
 
 **Important British officers**
 
 | British officer | Association |
 |---|---|
-| Hugh Rose | Suppression of revolt in Central India; associated with the defeat of Rani Lakshmibai |
+| Hugh Rose      | Suppression of revolt in Central India; associated with the defeat of Rani Lakshmibai |
 | Colin Campbell | Suppression of revolt at Lucknow |
 | John Nicholson | British operations in Delhi |
 | Henry Havelock | British operations at Kanpur and Lucknow |
@@ -362,7 +362,7 @@ Fixed prepositions are prepositions used after particular verbs, adjectives and 
 
 | President | Year |
 |---|---:|
-| W.C. Bonnerjee | 1885 |
+| W.C. Bannerjee | 1885 |
 | Dadabhai Naoroji | 1886 |
 | Badruddin Tyabji | 1887 |
 | George Yule | 1888 |
@@ -426,11 +426,11 @@ Other important leader: Aurobindo Ghosh.
 
 | Moderates | Extremists |
 |---|---|
-| Constitutional methods | More assertive methods |
-| Petitions and appeals | Boycott and passive resistance |
-| Faith in gradual reforms | Demand for Swaraj |
+| Constitutional methods      | More assertive methods |
+| Petitions and appeals       | Boycott and passive resistance |
+| Faith in gradual reforms    | Demand for Swaraj |
 | Limited public mobilisation | Wider public mobilisation |
-| Gokhale, Naoroji | Tilak, Lajpat Rai, Bipin Pal |
+| Gokhale, Naoroji            | Tilak, Lajpat Rai, Bipin Pal |
 
 **Important slogan**
 
@@ -557,7 +557,7 @@ Other important leader: Aurobindo Ghosh.
 | Leader | Organisation | Headquarters |
 |---|---|---|
 | Bal Gangadhar Tilak | Indian Home Rule League | Poona |
-| Annie Besant | All India Home Rule League | Madras |
+| Annie Besant        | All India Home Rule League | Madras |
 
 - Annie Besant was associated with *New India* and *Commonweal* newspapers.
 - Tilak's newspapers: *Kesari* (Marathi) and *The Mahratta* (English).
@@ -682,16 +682,16 @@ Other important leader: Aurobindo Ghosh.
 
 | Newspaper/Journal | Associated person |
 |---|---|
-| Kesari | Bal Gangadhar Tilak |
+| Kesari       | Bal Gangadhar Tilak |
 | The Mahratta | Bal Gangadhar Tilak |
-| Young India | Mahatma Gandhi |
-| New India | Annie Besant |
-| Commonweal | Annie Besant |
+| Young India  | Mahatma Gandhi |
+| New India    | Annie Besant |
+| Commonweal   | Annie Besant |
 | Amrita Bazar Patrika | Sisir Kumar Ghosh and Motilal Ghosh |
-| The Hindu | G. Subramania Iyer and associates |
+| The Hindu     | G. Subramania Iyer and associates |
 | Bande Mataram | Aurobindo Ghosh |
-| Al-Hilal | Maulana Abul Kalam Azad |
-| Rast Goftar | Dadabhai Naoroji |
+| Al-Hilal      | Maulana Abul Kalam Azad |
+| Rast Goftar   | Dadabhai Naoroji |
 
 ### 16. Important British administrators
 

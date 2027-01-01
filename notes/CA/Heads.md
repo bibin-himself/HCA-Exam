@@ -52,7 +52,7 @@
 
 | 23  | Chief Justice of India                        | Jst. Surya Kant                         | 53rd
 
-| 24  | Chief Justice of India (Exp)                  | Jst. Vikram Nath                        |
+| 24  | Chief Justice of India (Expct)                | Jst. Vikram Nath                        |
 
 
 

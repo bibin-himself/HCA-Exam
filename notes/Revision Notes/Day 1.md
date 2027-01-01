@@ -68,7 +68,7 @@
 | Event | Date |
 |---|---|
 | Constitution adopted | 26 November 1949 |
-| Constitution signed | 24 January 1950 |
+| Constitution signed  | 24 January 1950 |
 | Constitution came into force | 26 January 1950 |
 
 **Why 26 January?**

@@ -4,7 +4,7 @@ Officially `Approved/Enacted/Adopted` on  :
  `1949 Nov 26` (Constitution Day of India, National Legal Day)
 
 
-Came into `force/Commenced/Enforced` on  :
+Came into `force/Commenced/Enforced` on   :
  `1950 Jan 26` 
 
 
@@ -184,6 +184,7 @@ Key Phrase:
 
 `/// FORM OF GOVERNMENT \\\`
 Parliamentary Government
+Bicameral, federal parliamentary democracy modeled largely on the Westminster system
  - Adopted from Britain
 
 > Features in India
@@ -442,8 +443,8 @@ Enables:
 Strong central control during crises
 
 Types:
-National Emergency
-State Emergency - Art. 356 - President Rule/Constitutional Emergency
+National Emergency  - Art. 352
+State Emergency     - Art. 356 - President Rule/Constitutional Emergency
 Financial Emergency - Art. 360
 
 

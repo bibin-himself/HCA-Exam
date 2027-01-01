@@ -109,7 +109,12 @@
 
 
 
+Articles Only for Citizens:
+  Art. 15, 16, 19, 29, and 30
 
+
+Articles for both Citizens & Friendly Foreigners:
+	Art. 14, 20, 21, 21A, 22, 23, 24, 25, 26, 27, 28
 
 
 
@@ -317,7 +322,7 @@
    1. Prohibits employment of children below `14 years` in factories etc
    2. Does not prohibit in harmless/innocent work
    3. Related Laws:
-       * `Child & Adolescent Labour` (Prohibition & Regukation) Act, 1986
+       * `Child & Adolescent Labour` (Prohibition & Regulation) Act, 1986
        * `2016 Amendment` : Complete ban on employing children below 14 in all occupations (except if edu. isn't affected)
 
  
